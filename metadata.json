@@ -1,0 +1,6 @@
+{
+  "name": "Gemini RAG Studio",
+  "description": "Production-ready Retrieval-Augmented Generation (RAG) application with PDF support, vector search, and context-aware Gemini chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
